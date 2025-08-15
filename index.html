@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jane Brylle Malunhao - Portfolio</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+       
+        .hero {
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(135deg, #5a2d82, #c12a99);
+            color: white;
+        }
+        .profile-pic {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid white;
+            margin-bottom: 20px;
+        }
+        .hero h1 {
+            margin-bottom: 10px;
+            font-size: 2.5rem;
+        }
+        .hero p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+     
+        section {
+            padding: 50px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        section h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #5a2d82;
+            font-size: 1.8rem;
+            border-bottom: 2px solid #d6d6d6;
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+        section p {
+            text-align: justify;
+            font-size: 1rem;
+        }
+
+       
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+        .gallery .item {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+            text-align: center;
+            width: 260px;
+            transition: transform 0.3s ease;
+            cursor: pointer;
+        }
+        .gallery .item:hover {
+            transform: translateY(-5px);
+        }
+        .gallery img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+        .gallery p {
+            margin: 12px 0;
+            font-weight: 500;
+            color: #555;
+        }
+
+      
+        .skills ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+        .skills li {
+            background: white;
+            padding: 12px 20px;
+            border-radius: 6px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            font-weight: 500;
+            transition: background 0.3s ease;
+        }
+        .skills li:hover {
+            background: #f1e4f8;
+        }
+
+     
+        footer {
+            background: #5a2d82;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+        footer h2 {
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+        footer a {
+            color: #ffd700;
+            text-decoration: none;
+        }
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        
+        .lightbox {
+            display: none;
+            position: fixed;
+            z-index: 999;
+            padding-top: 50px;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0,0,0,0.9);
+        }
+        .lightbox-content {
+            display: block;
+            margin: auto;
+            max-width: 90%;
+            max-height: 80vh;
+        }
+        .close {
+            position: absolute;
+            top: 15px;
+            right: 35px;
+            color: white;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .close:hover {
+            color: #ccc;
+        }
+    </style>
+</head>
+<body>
+
+    
+    <header class="hero">
+        <img src="images/jane.png" alt="Profile Picture" class="profile-pic">
+        <h1>Jane Brylle Malunhao</h1>
+        <p>Project Manuscript | Creative Thinker | Graphic Designer</p>
+    </header>
+
+   
+    <section class="about">
+        <h2>About Me</h2>
+        <p>
+            Hello, I am Jane — a dedicated and creative professional passionate about designing and developing websites that seamlessly combine visual appeal with functionality. 
+            My aim is to craft digital experiences that are engaging, intuitive, and impactful.  
+            Outside of web development and design, I find joy in dancing and exploring innovative ideas that foster both personal and professional growth. 
+            I strongly believe that creativity, precision, and continuous learning are essential in delivering meaningful and high-quality work.
+        </p>
+    </section>
+
+   
+    <section class="achievements">
+        <h2>Achievements</h2>
+        <div class="gallery">
+            <div class="item" onclick="openLightbox('images\\pic1.jpg')">
+                <img src="images/pic1.jpg" alt="Achievement 1">
+                <p>Achievement 1</p>
+            </div>
+            <div class="item" onclick="openLightbox('images\\pic2.jpg')">
+                <img src="images/pic2.jpg" alt="Achievement 2">
+                <p>Achievement 2</p>
+            </div>
+            <div class="item" onclick="openLightbox('images\\pic3.jpg')">
+                <img src="images/pic3.png" alt="Achievement 3">
+                <p>Achievement 3</p>
+            </div>
+        </div>
+    </section>
+
+ 
+    <section class="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML & CSS</li>
+            <li>JavaScript</li>
+            <li>Responsive Web Design</li>
+            <li>UI/UX Basics</li>
+        </ul>
+    </section>
+
+  
+    <footer>
+        <h2>Contact Me</h2>
+        <p>Email: <a href="mailto:malunhaojane@gmail.com">malunhaojane@gmail.com</a></p>
+        <p>Phone: 0993-606-4536</p>
+    </footer>
+
+  
+    <div id="lightbox" class="lightbox">
+        <span class="close" onclick="closeLightbox()">&times;</span>
+        <img id="lightbox-img" class="lightbox-content" alt="Full Size">
+    </div>
+
+    <script>
+        function openLightbox(imgSrc) {
+            document.getElementById('lightbox').style.display = 'block';
+            document.getElementById('lightbox-img').src = imgSrc;
+        }
+        function closeLightbox() {
+            document.getElementById('lightbox').style.display = 'none';
+        }
+    </script>
+
+</body>
+</html>
